@@ -1,5 +1,5 @@
 import Foundation
-import SwiftUI
+import SwiftUI		
 
 struct Settings {
     @AppStorage("disableShorts")     var disableShorts     = true;

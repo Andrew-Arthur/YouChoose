@@ -11,7 +11,7 @@
 		EA7F56CC2B27F50C00F194B1 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA7F56CB2B27F50C00F194B1 /* ContentView.swift */; };
 		EA7F56CE2B27F50D00F194B1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EA7F56CD2B27F50D00F194B1 /* Assets.xcassets */; };
 		EA7F56D12B27F50D00F194B1 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EA7F56D02B27F50D00F194B1 /* Preview Assets.xcassets */; };
-		EA7F56DA2B27F95C00F194B1 /* S.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA7F56D92B27F95C00F194B1 /* S.swift */; };
+		EA7F56DA2B27F95C00F194B1 /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA7F56D92B27F95C00F194B1 /* Settings.swift */; };
 		EA7F56DC2B28055C00F194B1 /* Youtube.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA7F56DB2B28055C00F194B1 /* Youtube.swift */; };
 		EA9BA0422B56269C00A61FE5 /* DoubleTapSkip.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA9BA0412B56269C00A61FE5 /* DoubleTapSkip.swift */; };
 		EAB19B772B353C42003807D0 /* Video.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAB19B762B353C42003807D0 /* Video.swift */; };
@@ -29,7 +29,7 @@
 		EA7F56CB2B27F50C00F194B1 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		EA7F56CD2B27F50D00F194B1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		EA7F56D02B27F50D00F194B1 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
-		EA7F56D92B27F95C00F194B1 /* S.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = S.swift; sourceTree = "<group>"; };
+		EA7F56D92B27F95C00F194B1 /* Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
 		EA7F56DB2B28055C00F194B1 /* Youtube.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Youtube.swift; sourceTree = "<group>"; };
 		EA9BA0412B56269C00A61FE5 /* DoubleTapSkip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoubleTapSkip.swift; sourceTree = "<group>"; };
 		EAB19B762B353C42003807D0 /* Video.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Video.swift; sourceTree = "<group>"; };
@@ -73,7 +73,7 @@
 			children = (
 				EA7F56CB2B27F50C00F194B1 /* ContentView.swift */,
 				EA7F56DB2B28055C00F194B1 /* Youtube.swift */,
-				EA7F56D92B27F95C00F194B1 /* S.swift */,
+				EA7F56D92B27F95C00F194B1 /* Settings.swift */,
 				EA7F56C92B27F50C00F194B1 /* YouchooseApp.swift */,
 				EA7F56CD2B27F50D00F194B1 /* Assets.xcassets */,
 				EA7F56CF2B27F50D00F194B1 /* Preview Content */,
@@ -177,7 +177,7 @@
 				EAEE18B32B49AF8F0035A176 /* Controls.swift in Sources */,
 				EA7F56CA2B27F50C00F194B1 /* YouchooseApp.swift in Sources */,
 				EA7F56DC2B28055C00F194B1 /* Youtube.swift in Sources */,
-				EA7F56DA2B27F95C00F194B1 /* S.swift in Sources */,
+				EA7F56DA2B27F95C00F194B1 /* Settings.swift in Sources */,
 				EAFE367D2B43819400C908B1 /* Lower.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
